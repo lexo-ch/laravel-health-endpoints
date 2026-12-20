@@ -3,7 +3,7 @@
     "name": "lexo-laravel-health-endpoints",
     "devDependencies": {
         "@semantic-release/changelog": "^7.0.0",
-        "@semantic-release/git": "^11.0.0",
+        "@semantic-release/git": "^12.0.0",
         "semantic-release": "^25.0"
     }
 }
